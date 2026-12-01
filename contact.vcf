@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Alatli;Jane;;;
+FN:Jane Alatli
+ORG:Federation Lawyers
+TITLE:Principal Director
+TEL;TYPE=WORK,VOICE:+61296868090
+TEL;TYPE=CELL:+61413376245
+EMAIL;TYPE=INTERNET:jalatli@federationlawyers.com.au
+URL:https://www.federationlawyers.com.au/contact-us
+END:VCARD
